@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>
+        Feedback do Curso
+    </title>
+
+</head>
+
+<body>
+
+    <h1>
+        Enviar Feedback
+    </h1>
+
+    <form
+        action="/feedbacks/enviar"
+        method="POST"
+    >
+
+        <div>
+
+            <label>
+                Nome:
+            </label>
+
+            <input
+                type="text"
+                name="nome"
+                required
+            >
+
+        </div>
+
+        <br>
+
+        <div>
+
+            <label>
+                Comentário:
+            </label>
+
+            <br>
+
+            <textarea
+                name="comentario"
+                rows="5"
+                cols="40"
+                required
+            ></textarea>
+
+        </div>
+
+        <br>
+
+        <button type="submit">
+            Enviar Feedback
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="/feedbacks/lista">
+        Ver Feedbacks
+    </a>
+
+</body>
+
+</html>
